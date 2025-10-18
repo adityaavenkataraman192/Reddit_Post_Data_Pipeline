@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# FAISS & cache
+*.faiss
+*.pkl
+*.npy
+
+# VS Code / OS
+.vscode/
+.DS_Store
+
+# MongoDB local data
+data/
