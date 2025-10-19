@@ -10,7 +10,8 @@ It extracts community data from Reddit, processes and stores it in MongoDB, gene
 On top of this data layer, it integrates Ollama’s local LLM (Mistral / Llama 3) to enable natural-language Q&A through a custom-built Streamlit chat interface.
 The result is an intelligent chatbot capable of summarizing, analyzing, and discussing Reddit content contextually — all locally, without external APIs.
 
-🏗️ System Architecture
+ ## System Architecture
+
  ┌────────────┐       ┌──────────────┐       ┌────────────┐       ┌─────────────┐       ┌───────────────┐
  │ Reddit API │ ───▶  │ ETL Pipeline │ ───▶  │ MongoDB DB │ ───▶  │ FAISS Index │ ───▶  │ Ollama + LLM  │
  └────────────┘       └──────────────┘       └────────────┘       └─────────────┘       └───────────────┘
@@ -79,9 +80,13 @@ This design ensures factual, explainable output based on real Reddit data — no
 ## User Interface
 
 🔹The Streamlit front-end provides a modern chat experience with:
+
 🔹Persistent conversation memory (st.session_state)
+
 🔹Custom dark-themed styling
+
 🔹Smooth message rendering for both user and AI
+
 🔹Local execution — no external dependencies or costs
 
 Run with:
@@ -90,9 +95,13 @@ streamlit run llm_chat/reddit_chat_ui_v2.py
 
 ## Project Highlights
 🔹 End-to-End Data Engineering Implementation (ETL → Embedding → LLM)
+
 🔹 Vector Database Integration using FAISS for scalable similarity search
+
 🔹 Local LLM Deployment — secure, offline, and cost-free inference
+
 🔹 Data-Driven Conversational AI built over real Reddit community knowledge
+
 🔹 Reusable Modular Design for other text data sources (e.g., Twitter, News APIs)
 
 ## Key Learnings
@@ -110,16 +119,23 @@ Building interactive data-intelligent applications using Streamlit
 ## Future Roadmap
 
 🔹Automate data refresh cycles with Airflow / Prefect
+
 🔹Adopt LangChain or LlamaIndex for advanced RAG orchestration
+
 🔹Integrate multi-domain subreddits for cross-topic analysis
+
 🔹Extend interface with user feedback loops and analytics dashboards
+
 🔹Deploy to Streamlit Cloud / Hugging Face Spaces
 
 ## Author
 
 Adityaa Venkataraman
+
 🎓 M.S. Data Science — University of Maryland, Baltimore County
+
 💼 Data Analyst | Data Engineer | AI Practitioner
+
 🔗 LinkedIn
  • GitHub
 
